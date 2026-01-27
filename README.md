@@ -63,8 +63,8 @@ AWS | Linux (Ubuntu, CentOS) | macOS | Windows | Android | iOS
 ---
 
 ## 🎯 Engineering Principles
-- **Native APIs over wrappers**
-- **Deterministic tests > clever tests**
-- **CI is part of the product**
-- Exit-code hacks are an anti-pattern
+- *Native APIs over wrappers*
+- *Deterministic tests > clever tests*
+- *CI is part of the product*
+- *Exit-code hacks are an anti-pattern*
 - *Automation is software engineering, not scripting*
