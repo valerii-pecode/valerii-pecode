@@ -68,3 +68,4 @@ AWS | Linux (Ubuntu, CentOS) | macOS | Windows | Android | iOS
 - *CI is part of the product*
 - *Exit-code hacks are an anti-pattern*
 - *Automation is software engineering, not scripting*
+ 
